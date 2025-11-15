@@ -5,4 +5,7 @@ bahan-bahan :
 - telur
 
 langkah-langkah :
-1. goreng nasi
+1. masukan minyak
+2. panaskan minyak sampai didih
+3. masukan nasi kedalam wajan
+4. masukan telur
