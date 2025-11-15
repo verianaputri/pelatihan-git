@@ -7,5 +7,5 @@ bahan-bahan :
 langkah-langkah :
 1. masukan minyak
 2. panaskan minyak sampai didih
-3. masukan nasi kedalam wajan
-4. masukan telur
+3. masukan telur
+4. masukan nasi kedalam wajan
