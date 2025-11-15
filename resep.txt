@@ -1,0 +1,8 @@
+resep nasi goreng  
+
+bahan-bahan :
+- nasi
+- telur
+
+langkah-langkah :
+1. goreng nasi
